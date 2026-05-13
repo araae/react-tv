@@ -1,8 +1,8 @@
 //import useState react
 import { useState } from "react";
-import { shows as showsData } from "./shows/data";
-import ShowSelection from "./ShowSelection";
-import ShowDetails from "./ShowDetails";
+import { tvShows as showsData } from "./shows/data";
+import ShowSelection from "./shows/ShowSelection";
+import ShowDetails from "./shows/ShowDetails";
 
 // create function
 // store shows and selected show in state

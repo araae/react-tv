@@ -1,7 +1,7 @@
 //import useState from react, episodeList and episodeDetails
 import { useState } from "react";
-import { EpisodeList } from "./episodes/EpisodeList";
-import { EpisodeDetails } from "./episodes/EpisodeDetails";
+import EpisodeList from "../episodes/EpisodeList";
+import EpisodeDetails from "../episodes/EpisodeDetails";
 
 //create and export ShowDetail function
 //store episodes that are selected in state
