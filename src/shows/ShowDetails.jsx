@@ -9,23 +9,21 @@ import { EpisodeDetails } from "./episodes/EpisodeDetails";
 //if show is selected show episode detail
 //pass the show episodes and the selection function to components
 export default function ShowDetails({ show }) {
-  const [selectedEpisode, setSelectedEpisode] = useState(null);
+  const [selectedEpisode, setSelectedEpisode] = useState();
 
   if (!show) {
-    return (
-      <section>
-        <p>Please select a show to view its details!</p>
-      </section>
-    );
+    return <p className="show-details">Please select a show.</p>;
   }
 
   return (
-    <section className="show-details">
+    <div className="show-details">
       <EpisodeList
+        name={show.name}
         episodes={show.episodes}
+        selectedEpisode={selectedEpisode}
         setSelectedEpisode={setSelectedEpisode}
       />
-      <EpisodeDetails episode={selectedEpisode} />
-    </section>
+      <EpisodeDetails />
+    </div>
   );
 }
